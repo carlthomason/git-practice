@@ -1,0 +1,3 @@
+Github: assignment on create repos using Git and Github for JavaScript class.
+BrightSpace: Access all assignments for courses at SWIC.
+Coursera: I am taking IBM Courses for AI Development and Data Science.
