@@ -1,0 +1,2 @@
+This lesson is to learn about Git and GitHub fundamentals such as 
+commits, messages, repos, push, and restore. 
