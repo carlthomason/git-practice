@@ -1,2 +1,6 @@
 This lesson is to learn about Git and GitHub fundamentals such as 
 commits, messages, repos, push, and restore. 
+
+I am learning Git fundamentals.
+Git tracks every change I make.
+I can commit my work to save progress.
