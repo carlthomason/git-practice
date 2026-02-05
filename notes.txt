@@ -1,0 +1,4 @@
+This week we were taught had to commit messages using git and how to verify changes
+have been made. We were also taught how to create a repo from the terminal
+and push changes to the repo. We were also taught how to restore information 
+using Git. Plus, the importance of commit messages.
