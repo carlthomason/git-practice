@@ -6,3 +6,5 @@ Git tracks every change I make.
 I can commit my work to save progress.
 
 I just pushed my first repo to Github!
+
+**Test Commit - Bad Message**
